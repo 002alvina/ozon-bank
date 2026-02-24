@@ -1,0 +1,16 @@
+server:
+  host: 0.0.0.0
+  port: 8080
+  base_url: http://localhost:8080
+  read_timeout_seconds: 5
+  write_timeout_seconds: 5
+  idle_timeout_seconds: 30
+
+storage:
+  type: memory
+  postgres:
+    dsn: postgres://postgres:postgres@postgres:5432/shortener?sslmode=disable
+
+hash:
+  length: 10
+  alphabet: abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_

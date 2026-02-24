@@ -1,0 +1,9 @@
+basePath: /
+info:
+  contact: {}
+  title: Сокращатель ссылок - тестовое в OZON
+  version: "1.0"
+paths: {}
+schemes:
+- http
+swagger: "2.0"
